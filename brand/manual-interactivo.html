@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manual de Identidad Visual — GRUPO DILAS® & DILAS Soluciones Digitales</title>
+  <link rel="icon" type="image/svg+xml" href="./logos/dilas-isotipo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --navy: #0A2540;
+      --dark: #061326;
+      --royal: #1D4ED8;
+      --cyan: #06B6D4;
+      --emerald: #10B981;
+      --cloud: #F8FAFC;
+      --border: #E2E8F0;
+      --muted: #475569;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--cloud);
+      color: var(--navy);
+      line-height: 1.6;
+    }
+    header {
+      background: radial-gradient(circle at 80% 20%, rgba(6,182,212,0.22), transparent 45%),
+                  linear-gradient(135deg, #061326 0%, #0A2540 100%);
+      color: #fff;
+      padding: 64px 24px;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+    .container { max-width: 1180px; margin: 0 auto; }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(6, 182, 212, 0.15);
+      border: 1px solid rgba(6, 182, 212, 0.4);
+      color: #67E8F9;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+    h1, h2, h3 { font-family: 'Plus Jakarta Sans', sans-serif; }
+    header h1 { font-size: clamp(28px, 4vw, 44px); font-weight: 800; margin-bottom: 12px; }
+    header p { color: #CBD5E1; max-width: 720px; font-size: 17px; }
+    section { padding: 56px 24px; border-bottom: 1px solid var(--border); }
+    .sec-title {
+      font-size: 26px;
+      font-weight: 800;
+      margin-bottom: 8px;
+      color: var(--navy);
+    }
+    .sec-sub {
+      color: var(--muted);
+      margin-bottom: 32px;
+      font-size: 15px;
+    }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 24px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+    .logo-card {
+      border-radius: 18px;
+      padding: 36px 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 250px;
+      border: 1px solid var(--border);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .logo-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 16px 32px rgba(10, 37, 64, 0.08);
+    }
+    .logo-card.light { background: #FFFFFF; }
+    .logo-card.dark { background: linear-gradient(145deg, #061326, #0A2540); color: #fff; border-color: #1E3A5F; }
+    .logo-preview {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 130px;
+      padding: 12px;
+    }
+    .logo-preview img { max-width: 100%; max-height: 105px; height: auto; }
+    .logo-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 18px;
+      border-top: 1px solid rgba(148, 163, 184, 0.2);
+      font-size: 13px;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .dl-links { display: flex; gap: 8px; }
+    .btn-dl {
+      text-decoration: none;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11.5px;
+      padding: 5px 10px;
+      border-radius: 6px;
+      font-weight: 600;
+      background: rgba(6, 182, 212, 0.12);
+      color: #0891B2;
+      border: 1px solid rgba(6, 182, 212, 0.3);
+    }
+    .logo-card.dark .btn-dl { color: #67E8F9; }
+    .swatch-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 18px;
+    }
+    .swatch {
+      background: #fff;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      cursor: pointer;
+      transition: transform 0.18s ease;
+    }
+    .swatch:hover { transform: translateY(-4px); }
+    .swatch-color { height: 110px; position: relative; }
+    .copy-pill {
+      position: absolute;
+      right: 10px;
+      bottom: 10px;
+      background: rgba(0,0,0,0.45);
+      color: #fff;
+      font-size: 11px;
+      padding: 3px 8px;
+      border-radius: 6px;
+      font-family: 'JetBrains Mono', monospace;
+    }
+    .swatch-info { padding: 16px; }
+    .swatch-info h4 { font-size: 15px; margin-bottom: 4px; }
+    .swatch-code {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 13px;
+      color: var(--royal);
+      font-weight: 600;
+    }
+    .swatch-role { font-size: 12.5px; color: var(--muted); margin-top: 6px; }
+    .type-box {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+    }
+    .biz-card-wrap {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 28px;
+    }
+    .biz-card {
+      aspect-ratio: 1.75 / 1;
+      border-radius: 18px;
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 20px 40px rgba(6, 19, 38, 0.14);
+    }
+    .biz-front {
+      background: radial-gradient(circle at 90% 15%, rgba(16,185,129,0.22), transparent 40%),
+                  linear-gradient(135deg, #061326 0%, #0A2540 100%);
+      color: #fff;
+    }
+    .biz-back {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+    }
+    #toast {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      background: #0A2540;
+      color: #fff;
+      padding: 12px 20px;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 600;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s ease;
+      border-left: 4px solid #10B981;
+      z-index: 999;
+    }
+    #toast.show { opacity: 1; }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <span class="badge">Manual Interactivo de Marca v1.0</span>
+    <h1>GRUPO DILAS® &amp; DILAS Soluciones Digitales</h1>
+    <p>Sistema de identidad visual corporativa, logotipos oficiales vectoriales (SVG/PNG), arquitectura cromática y tipografía oficial lista para web, plataformas educativas e imprenta.</p>
+  </div>
+</header>
+
+<section>
+  <div class="container">
+    <h2 class="sec-title">1. Marca Registrada Paraguas — GRUPO DILAS®</h2>
+    <p class="sec-sub">Uso institucional para contratos, facturación, respaldo corporativo y registro marcario ante INDECOPI.</p>
+    <div class="grid-2">
+      <div class="logo-card light">
+        <div class="logo-preview">
+          <img src="./logos/grupo-dilas-principal.svg" alt="Grupo Dilas Principal" />
+        </div>
+        <div class="logo-meta">
+          <strong>Versión Principal (Fondo Claro)</strong>
+          <div class="dl-links">
+            <a class="btn-dl" href="./logos/grupo-dilas-principal.svg" download>SVG</a>
+            <a class="btn-dl" href="./logos/png/grupo-dilas-principal.png" download>PNG HD</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="logo-card dark">
+        <div class="logo-preview">
+          <img src="./logos/grupo-dilas-oscuro.svg" alt="Grupo Dilas Fondo Oscuro" />
+        </div>
+        <div class="logo-meta">
+          <strong>Versión Institucional (Fondo Oscuro)</strong>
+          <div class="dl-links">
+            <a class="btn-dl" href="./logos/grupo-dilas-oscuro.svg" download>SVG</a>
+            <a class="btn-dl" href="./logos/png/grupo-dilas-oscuro.png" download>PNG HD</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2 class="sec-title">2. Marca Comercial — DILAS Soluciones Digitales</h2>
+    <p class="sec-sub">Identidad comercial activa para Páginas Web, Plataformas Moodle/EdTech, Sistemas CRM y Software a Medida.</p>
+    <div class="grid-2">
+      <div class="logo-card light">
+        <div class="logo-preview">
+          <img src="./logos/dilas-soluciones-principal.svg" alt="Dilas Soluciones Principal" />
+        </div>
+        <div class="logo-meta">
+          <strong>Imagotipo Comercial (Fondo Claro)</strong>
+          <div class="dl-links">
+            <a class="btn-dl" href="./logos/dilas-soluciones-principal.svg" download>SVG</a>
+            <a class="btn-dl" href="./logos/png/dilas-soluciones-principal.png" download>PNG HD</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="logo-card dark">
+        <div class="logo-preview">
+          <img src="./logos/dilas-soluciones-oscuro.svg" alt="Dilas Soluciones Oscuro" />
+        </div>
+        <div class="logo-meta">
+          <strong>Imagotipo Comercial (Fondo Oscuro / Web)</strong>
+          <div class="dl-links">
+            <a class="btn-dl" href="./logos/dilas-soluciones-oscuro.svg" download>SVG</a>
+            <a class="btn-dl" href="./logos/png/dilas-soluciones-oscuro.png" download>PNG HD</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid-3" style="margin-top: 24px;">
+      <div class="logo-card light">
+        <div class="logo-preview">
+          <img src="./logos/dilas-isotipo.svg" alt="Isotipo D Transparente" style="max-height: 92px;" />
+        </div>
+        <div class="logo-meta">
+          <strong>Isotipo "D" (Favicon / App)</strong>
+          <div class="dl-links">
+            <a class="btn-dl" href="./logos/dilas-isotipo.svg" download>SVG</a>
+            <a class="btn-dl" href="./logos/png/dilas-isotipo.png" download>PNG</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="logo-card light">
+        <div class="logo-preview">
+          <img src="./logos/dilas-isotipo-avatar.svg" alt="Avatar Redes Sociales" style="max-height: 92px;" />
+        </div>
+        <div class="logo-meta">
+          <strong>Avatar WhatsApp / LinkedIn</strong>
+          <div class="dl-links">
+            <a class="btn-dl" href="./logos/dilas-isotipo-avatar.svg" download>SVG</a>
+            <a class="btn-dl" href="./logos/png/dilas-isotipo-avatar.png" download>PNG</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="logo-card light">
+        <div class="logo-preview">
+          <img src="./logos/dilas-monocromo.svg" alt="Monocromo" />
+        </div>
+        <div class="logo-meta">
+          <strong>Monocromo (Sellos / Legal)</strong>
+          <div class="dl-links">
+            <a class="btn-dl" href="./logos/dilas-monocromo.svg" download>SVG</a>
+            <a class="btn-dl" href="./logos/png/dilas-monocromo.png" download>PNG</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2 class="sec-title">3. Paleta de Colores Oficial (Clic para copiar HEX)</h2>
+    <p class="sec-sub">Equilibrio estratégico entre autoridad corporativa, innovación tecnológica y crecimiento educativo/comercial.</p>
+    <div class="swatch-grid">
+      <div class="swatch" onclick="copyHex('#0A2540')">
+        <div class="swatch-color" style="background:#0A2540;"><span class="copy-pill">Copiar</span></div>
+        <div class="swatch-info">
+          <h4>Azul Profundo Dilas</h4>
+          <div class="swatch-code">#0A2540 · RGB(10, 37, 64)</div>
+          <p class="swatch-role">Primario Corporativo · Grupo Dilas® y titulares</p>
+        </div>
+      </div>
+
+      <div class="swatch" onclick="copyHex('#1D4ED8')">
+        <div class="swatch-color" style="background:#1D4ED8;"><span class="copy-pill">Copiar</span></div>
+        <div class="swatch-info">
+          <h4>Azul Real Digital</h4>
+          <div class="swatch-code">#1D4ED8 · RGB(29, 78, 216)</div>
+          <p class="swatch-role">Estructura tecnológica, botones primarios y enlaces</p>
+        </div>
+      </div>
+
+      <div class="swatch" onclick="copyHex('#06B6D4')">
+        <div class="swatch-color" style="background:#06B6D4;"><span class="copy-pill">Copiar</span></div>
+        <div class="swatch-info">
+          <h4>Cian Innovación</h4>
+          <div class="swatch-code">#06B6D4 · RGB(6, 182, 212)</div>
+          <p class="swatch-role">Acento principal · Dilas Soluciones Digitales</p>
+        </div>
+      </div>
+
+      <div class="swatch" onclick="copyHex('#10B981')">
+        <div class="swatch-color" style="background:#10B981;"><span class="copy-pill">Copiar</span></div>
+        <div class="swatch-info">
+          <h4>Esmeralda Crecimiento</h4>
+          <div class="swatch-code">#10B981 · RGB(16, 185, 129)</div>
+          <p class="swatch-role">Plataformas Moodle / EdTech, métricas CRM y WhatsApp</p>
+        </div>
+      </div>
+
+      <div class="swatch" onclick="copyHex('#061326')">
+        <div class="swatch-color" style="background:#061326;"><span class="copy-pill">Copiar</span></div>
+        <div class="swatch-info">
+          <h4>Noche Pizarra</h4>
+          <div class="swatch-code">#061326 · RGB(6, 19, 38)</div>
+          <p class="swatch-role">Fondos Hero oscuros y presentaciones ejecutivas</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2 class="sec-title">4. Tipografía &amp; Aplicaciones Corporativas</h2>
+    <p class="sec-sub">Fuentes de libre licenciamiento comercial (Google Fonts) y vista previa de papelería ejecutiva.</p>
+    <div class="grid-2" style="margin-bottom: 32px;">
+      <div class="type-box">
+        <span style="font-size:12px; font-weight:700; color:#06B6D4; letter-spacing:2px;">TITULARES Y MARCA</span>
+        <h3 style="font-size:34px; margin:8px 0;">Plus Jakarta Sans</h3>
+        <p style="font-family:'Plus Jakarta Sans'; font-weight:800; font-size:22px; color:#0A2540;">Aa Bb Cc Dd Ee Ff Gg 0123456789</p>
+        <p style="color:#475569; font-size:14px; margin-top:10px;">Utilizada en ExtraBold (800) y Bold (700) para el logotipo, encabezados web y portadas comerciales.</p>
+      </div>
+      <div class="type-box">
+        <span style="font-size:12px; font-weight:700; color:#10B981; letter-spacing:2px;">CUERPO DE TEXTO E INTERFACES UI</span>
+        <h3 style="font-family:'Inter'; font-size:34px; margin:8px 0;">Inter UI</h3>
+        <p style="font-family:'Inter'; font-weight:500; font-size:20px; color:#0A2540;">Soluciones Web · Moodle · CRM · Software a Medida</p>
+        <p style="color:#475569; font-size:14px; margin-top:10px;">Máxima claridad de lectura en párrafos, paneles administrativos, aulas virtuales y cotizaciones.</p>
+      </div>
+    </div>
+
+    <div class="biz-card-wrap">
+      <div class="biz-card biz-front">
+        <img src="./logos/dilas-soluciones-oscuro.svg" alt="Logo Tarjeta" style="width: 230px;" />
+        <div style="display:flex; justify-content:space-between; align-items:flex-end; font-size:12px; color:#94A3B8;">
+          <span>WEB · MOODLE · CRM · SOFTWARE</span>
+          <span style="color:#38BDF8; font-weight:600;">GRUPO DILAS®</span>
+        </div>
+      </div>
+
+      <div class="biz-card biz-back">
+        <div>
+          <h4 style="font-size:19px; font-weight:800; color:#0A2540;">Dirección Ejecutiva</h4>
+          <p style="font-size:13px; color:#0891B2; font-weight:600;">DILAS Soluciones Digitales</p>
+        </div>
+        <div style="font-size:13px; color:#475569; display:grid; gap:4px;">
+          <div>📧 contacto@dilas.pe</div>
+          <div>🌐 www.dilas.pe</div>
+          <div>📍 Lima, Perú · Una división de <strong>GRUPO DILAS®</strong></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div id="toast">Código copiado al portapapeles</div>
+
+<script>
+  function copyHex(hex) {
+    navigator.clipboard.writeText(hex);
+    const toast = document.getElementById('toast');
+    toast.textContent = 'Color ' + hex + ' copiado al portapapeles';
+    toast.classList.add('show');
+    setTimeout(() => toast.classList.remove('show'), 2000);
+  }
+</script>
+</body>
+</html>

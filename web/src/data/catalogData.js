@@ -1,0 +1,306 @@
+export const WEB_PLANS = [
+  {
+    category: 'Landing Pages & Captación Rápida',
+    subtitle: 'Ideal para campañas en Google/Meta Ads, servicios profesionales y lanzamientos comerciales.',
+    plans: [
+      {
+        name: 'Landing Esencial',
+        price: 'S/ 690',
+        billing: 'Pago único',
+        delivery: '5 días hábiles',
+        desc: 'Presencia inmediata de una sola página optimizada para recibir consultas directas en WhatsApp.',
+        features: [
+          'Diseño ejecutivo de 1 página (hasta 5 bloques estratégicos)',
+          'Adaptación perfecta a celulares, tablets y escritorio',
+          'Botón flotante y formulario conectado a WhatsApp',
+          'Certificado de seguridad SSL y carga ultrarrápida',
+          '30 días de garantía técnica post-entrega',
+        ],
+      },
+      {
+        name: 'Landing Conversión Pro',
+        badge: 'Más elegido',
+        featured: true,
+        price: 'S/ 1,190',
+        billing: 'Pago único',
+        delivery: '7 días hábiles',
+        desc: 'Diseñada con arquitectura persuasiva B2B/Educativa, métricas de conversión y SEO inicial.',
+        features: [
+          'Hasta 8 secciones de alto impacto + animaciones ejecutivas',
+          'Redacción comercial persuasiva orientada a ventas (Copywriting)',
+          'Integración de Google Analytics 4 y Pixel de Meta/TikTok',
+          'Cotizador rápido interactivo hacia WhatsApp y Correo',
+          'Configuración de hasta 3 correos corporativos',
+        ],
+      },
+      {
+        name: 'Landing + Mini Catálogo',
+        price: 'S/ 1,650',
+        billing: 'Pago único',
+        delivery: '10 días hábiles',
+        desc: 'Muestra tus cursos, programas, paquetes o productos destacados con solicitud de pedido directo.',
+        features: [
+          'Vitrina filtrable de hasta 25 servicios, cursos o productos',
+          'Carrito de cotización rápida directo a WhatsApp',
+          'Panel autoadministrable fácil de actualizar',
+          'Indexación técnica en Google Search Console',
+          'Capacitación grabada para tu equipo',
+        ],
+      },
+    ],
+  },
+  {
+    category: 'Sitios Web Corporativos & E-Commerce',
+    subtitle: 'Portales multipágina para empresas consolidadas, instituciones educativas y tiendas virtuales.',
+    plans: [
+      {
+        name: 'Corporativa Esencial',
+        price: 'S/ 1,890',
+        billing: 'Pago único',
+        delivery: '12 días hábiles',
+        desc: 'Portal multipágina formal que proyecta respaldo institucional ante clientes y licitaciones.',
+        features: [
+          'Hasta 5 pestañas internas (Inicio, Nosotros, Servicios, Proyectos, Contacto)',
+          'Diseño UX/UI alineado a tu manual de marca',
+          'Optimización SEO local (Google Business + metadatos)',
+          'Correos corporativos configurados + Mapa interactivo',
+          'Capacitación + 60 días de garantía técnica',
+        ],
+      },
+      {
+        name: 'Corporativa Ejecutiva B2B',
+        badge: 'Recomendado Empresas',
+        featured: true,
+        price: 'S/ 2,950',
+        billing: 'Pago único',
+        delivery: '15–18 días hábiles',
+        desc: 'Arquitectura digital completa con blog autoadministrable, captación de leads y máxima velocidad.',
+        features: [
+          'Hasta 10 páginas internas + páginas individuales por servicio',
+          'Panel administrador para publicar noticias, artículos o casos de éxito',
+          'Integración directa de prospectos con CRM y WhatsApp',
+          'Optimización avanzada Core Web Vitals (95+ en velocidad)',
+          'Soporte prioritario y respaldo GRUPO DILAS®',
+        ],
+      },
+      {
+        name: 'Tienda Virtual / E-Commerce Pro',
+        price: 'S/ 3,890',
+        billing: 'Pago único',
+        delivery: '20 días hábiles',
+        desc: 'Vende productos físicos o cursos online las 24 horas con pagos automáticos en el Perú.',
+        features: [
+          'Catálogo ilimitado con categorías, filtros, stock y cupones',
+          'Pasarela integrada (Culqi, Niubiz, Izipay, Mercado Pago, Yape/Plin)',
+          'Cálculo de envíos por distrito/provincia y correos automáticos',
+          'Panel de pedidos, clientes y reportes de ventas',
+          'Entrenamiento completo al equipo comercial',
+        ],
+      },
+    ],
+  },
+];
+
+export const MOODLE_PLANS = [
+  {
+    name: 'Campus Inicial',
+    target: 'Academias, consultoras y centros de formación en lanzamiento',
+    price: 'S/ 2,200',
+    monthly: 'Soporte Cloud opcional desde S/ 180/mes',
+    featured: false,
+    capacity: 'Hasta 250 alumnos activos',
+    features: [
+      'Instalación de Moodle última versión LTS en servidor Cloud',
+      'Configuración con tu dominio (aula.tuinstitucion.com)',
+      'Personalización visual con tu logotipo y paleta institucional',
+      'Estructura inicial de categorías, aulas, tareas y exámenes',
+      'Certificados PDF automáticos personalizables',
+      'Capacitación en vivo para administradores y docentes',
+    ],
+  },
+  {
+    name: 'Campus Institucional Pro',
+    badge: 'Líder EdTech',
+    target: 'Institutos, colegios, escuelas de posgrado y empresas medianas',
+    price: 'S/ 4,400',
+    monthly: 'Soporte Cloud gestionado desde S/ 350/mes',
+    featured: true,
+    capacity: 'Hasta 1,200 alumnos activos',
+    features: [
+      'Servidor Cloud optimizado para alta concurrencia en exámenes',
+      'Diseño UX/UI ejecutivo moderno con panel intuitivo para alumnos',
+      'Certificados automáticos con código QR de verificación pública',
+      'Integración con Zoom / Google Meet / Microsoft Teams',
+      'Pasarela de venta automática de cursos (Matrícula 24/7)',
+      'Reportes académicos y seguimiento de asistencia descargables',
+    ],
+  },
+  {
+    name: 'Campus Corporativo & SST Enterprise',
+    target: 'Universidades, corporaciones multi-sede, minería e industria',
+    price: 'Desde S/ 7,900',
+    monthly: 'SLA Dedicado y Alta Disponibilidad a medida',
+    featured: false,
+    capacity: '+3,000 usuarios / Multi-sede',
+    features: [
+      'Arquitectura Cloud escalable (base de datos separada + backups diarios)',
+      'Rutas de aprendizaje obligatorias por cargo o sede (Inducción / SST)',
+      'Dashboards auditables de cumplimiento para Recursos Humanos',
+      'Inicio de sesión único (SSO Microsoft 365 / Google Workspace)',
+      'Integración vía API con ERP, CRM o sistema académico interno',
+      'Soporte técnico prioritario con acuerdo de nivel de servicio (SLA)',
+    ],
+  },
+];
+
+export const CRM_SYSTEMS = [
+  {
+    code: 'DILAS CRM COMERCIAL',
+    name: 'CRM Embudo de Ventas & WhatsApp',
+    setup: 'Setup desde S/ 1,950',
+    subscription: 'Planes desde S/ 149 / mes',
+    desc: 'Deja atrás las hojas de Excel desordenadas. Centraliza cada cliente potencial que escribe desde tu web, redes sociales o WhatsApp en un tablero visual etapa por etapa.',
+    highlights: [
+      'Tablero Kanban de oportunidades (Nuevo → Contactado → Cotizado → Cerrado)',
+      'Asignación de vendedores, tareas y alertas automáticas de seguimiento',
+      'Historial unificado de conversaciones, cotizaciones PDF y llamadas',
+      'Dashboard gerencial de ventas cerradas, motivos de pérdida y metas',
+    ],
+  },
+  {
+    code: 'DILAS CRM EDUCATIVO',
+    name: 'CRM de Admisión y Matrículas',
+    setup: 'Setup desde S/ 2,600',
+    subscription: 'Planes desde S/ 220 / mes',
+    desc: 'Diseñado específicamente para admisión de institutos, diplomados, colegios y academias que necesitan convertir postulantes en matriculados rápidamente.',
+    highlights: [
+      'Captura automática de interesados por carrera, curso o sede',
+      'Envío rápido de brochures, temarios y enlaces de pago por WhatsApp',
+      'Control de metas por asesor educativo y campañas publicitarias',
+      'Conexión directa con tu Campus Virtual Moodle al confirmar el pago',
+    ],
+  },
+  {
+    code: 'DILAS GESTIÓN PYME',
+    name: 'Sistema de Cotizaciones, Clientes y Cobranzas',
+    setup: 'Setup desde S/ 2,400',
+    subscription: 'Planes desde S/ 169 / mes',
+    desc: 'Ideal para empresas de servicios técnicos, ingenierías, agencias y distribuidoras B2B que emiten cotizaciones formales y controlan pagos recurrentes.',
+    highlights: [
+      'Generador de cotizaciones formales en PDF en menos de 1 minuto',
+      'Control de cuentas por cobrar, vencimientos y renovaciones anuales',
+      'Directorio corporativo por RUC/DNI y órdenes de servicio',
+      'Exportación contable e integración opcional con Facturación SUNAT',
+    ],
+  },
+];
+
+export const CUSTOM_PROBLEMS = [
+  {
+    title: 'Procesos atrapados en Excel y papel',
+    desc: 'Transformamos hojas de cálculo frágiles y formatos físicos en una plataforma web centralizada con permisos por usuario y auditoría en tiempo real.',
+  },
+  {
+    title: 'Operaciones, inventarios y logística propia',
+    desc: 'Control exacto de almacenes, órdenes de trabajo, flotas, despachos o servicios en campo desde cualquier celular o computadora.',
+  },
+  {
+    title: 'Portales privados para clientes o socios',
+    desc: 'Brinda a tus clientes un acceso seguro con usuario y contraseña para consultar estados de proyecto, descargar certificados, facturas o abrir tickets.',
+  },
+  {
+    title: 'Clientes, contratos y cobranzas recurrentes',
+    desc: 'Automatiza avisos de pago, control de cuotas, cronogramas, estados de cuenta y generación de reportes financieros sin errores manuales.',
+  },
+  {
+    title: 'Sistemas desconectados entre sí (APIs)',
+    desc: 'Hacemos que tu Página Web, tu CRM, tu Aula Moodle, tu ERP y la Facturación Electrónica SUNAT se comuniquen automáticamente sin doble digitación.',
+  },
+  {
+    title: 'Plataformas SaaS y nuevos productos digitales',
+    desc: 'Si tienes una idea de negocio tecnológico escalable, construimos tu MVP y arquitectura completa lista para comercializar por suscripción.',
+  },
+];
+
+export const SUPPORT_PLANS = [
+  {
+    name: 'Plan Continuidad Web',
+    price: 'S/ 79',
+    period: '/ mes',
+    annualNote: 'o S/ 790 al año (Ahorras 2 meses)',
+    target: 'Para Landing Pages y Webs Corporativas',
+    features: [
+      'Monitoreo permanente de disponibilidad y certificado SSL',
+      'Copias de seguridad (backups) semanales en la nube',
+      'Actualizaciones preventivas de seguridad y rendimiento',
+      'Hasta 2 ajustes mensuales de textos, fotos o promociones',
+      'Soporte directo por WhatsApp y correo en horario hábil',
+    ],
+  },
+  {
+    name: 'Plan Cloud & Moodle Pro',
+    badge: 'Más contratado',
+    featured: true,
+    price: 'S/ 249',
+    period: '/ mes',
+    annualNote: 'o S/ 2,490 al año (Ahorras 2 meses)',
+    target: 'Para Aulas Virtuales Moodle, Tiendas y Portales Activos',
+    features: [
+      'Administración integral de servidor Cloud de alto rendimiento',
+      'Copias de seguridad diarias automatizadas fuera del servidor',
+      'Optimización de base de datos Moodle y soporte en exámenes',
+      'Hasta 5 horas mensuales para mejoras visuales o nuevos bloques',
+      'Tiempo de respuesta prioritario ante incidencias críticas',
+    ],
+  },
+  {
+    name: 'Plan Socio Tecnológico B2B',
+    price: 'S/ 590',
+    period: '/ mes',
+    annualNote: 'Acuerdo corporativo con SLA garantizado',
+    target: 'Para Empresas con CRM, Moodle Corporativo o Software Propio',
+    features: [
+      'Infraestructura dedicada monitoreada 24/7 con alertas en vivo',
+      'Bolsa mensual de horas de ingeniería para mejoras evolutivas',
+      'Reunión ejecutiva trimestral de métricas y optimización digital',
+      'Atención preferente con Acuerdo de Nivel de Servicio (SLA)',
+      'Respaldo contractual directo de GRUPO DILAS®',
+    ],
+  },
+];
+
+export const PORTFOLIO_ITEMS = [
+  {
+    id: 'demo-moodle',
+    type: 'DEMO INTERACTIVA EN VIVO',
+    category: 'Plataforma Educativa Moodle',
+    title: 'DILAS Campus Virtual Institucional',
+    subtitle: 'Entorno E-Learning completo para institutos, academias y capacitación SST',
+    desc: 'Explora en vivo cómo ven la plataforma tus estudiantes y directores: cursos con barra de progreso, evaluaciones calificadas al instante y emisión de certificados con código QR verificable.',
+    tags: ['Moodle Cloud', 'Certificados QR', 'Zoom Integrado', 'Pasarela Culqi/Yape'],
+    accent: '#10B981',
+    interactiveType: 'moodle',
+  },
+  {
+    id: 'demo-crm',
+    type: 'DEMO INTERACTIVA EN VIVO',
+    category: 'Sistema CRM & Ventas WhatsApp',
+    title: 'DILAS CRM Pipeline Ejecutivo',
+    subtitle: 'Control comercial B2B y admisión educativa en tiempo real',
+    desc: 'Prueba el tablero interactivo: mueve oportunidades comerciales entre etapas, simula el ingreso de un nuevo lead desde la web y visualiza cómo se actualiza el pronóstico de ingresos al instante.',
+    tags: ['Embudo Kanban', 'WhatsApp API', 'Alertas Comerciales', 'Reportes Gerenciales'],
+    accent: '#06B6D4',
+    interactiveType: 'crm',
+  },
+  {
+    id: 'demo-portal',
+    type: 'ARQUITECTURA MODELO',
+    category: 'Portal Corporativo & Cotizador B2B',
+    title: 'Portal Corporativo Ingeniería & Servicios',
+    subtitle: 'Sitio web empresarial multipágina diseñado para cerrar contratos corporativos',
+    desc: 'Estructura enfocada en licitaciones y clientes empresariales: catálogo técnico de servicios, credenciales ISO/homologaciones, carga en menos de 1 segundo y captación directa al área comercial.',
+    tags: ['SEO Técnico 99/100', 'Diseño Ejecutivo', 'Cotizador B2B', 'Correos Corporativos'],
+    accent: '#1D4ED8',
+    interactiveType: 'portal',
+  },
+];

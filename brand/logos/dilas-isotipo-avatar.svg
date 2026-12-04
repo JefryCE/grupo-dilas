@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="512" height="512" fill="none">
+  <defs>
+    <linearGradient id="bgDark" x1="0" y1="0" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0A2540"/>
+      <stop offset="100%" stop-color="#061326"/>
+    </linearGradient>
+    <linearGradient id="arcBright" x1="44" y1="20" x2="102" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="55%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Contenedor Avatar Redes / App -->
+  <rect x="0" y="0" width="120" height="120" rx="26" fill="url(#bgDark)"/>
+  <rect x="2" y="2" width="116" height="116" rx="24" stroke="#1E3A5F" stroke-width="1.5"/>
+
+  <!-- Pilar Blanco Corporativo -->
+  <rect x="22" y="22" width="18" height="76" rx="6" fill="#FFFFFF"/>
+
+  <!-- Arco "D" Luminoso -->
+  <path d="M48 30H60C77.6731 30 90 42.7599 90 60C90 77.2401 77.6731 90 60 90H48"
+        stroke="url(#arcBright)"
+        stroke-width="16"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+
+  <!-- Nodos Internos -->
+  <path d="M40 46H55L63 39" stroke="#38BDF8" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M40 60H62" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M40 74H55L63 81" stroke="#34D399" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <circle cx="65" cy="38" r="4.5" fill="#38BDF8"/>
+  <circle cx="65" cy="60" r="4.5" fill="#FFFFFF"/>
+  <circle cx="65" cy="82" r="4.5" fill="#10B981"/>
+</svg>

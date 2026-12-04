@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="512" height="512" fill="none">
+  <defs>
+    <linearGradient id="dilasArcGrad" x1="42" y1="16" x2="104" y2="104" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1D4ED8"/>
+      <stop offset="55%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <linearGradient id="dilasPillarGrad" x1="18" y1="16" x2="38" y2="104" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0A2540"/>
+      <stop offset="100%" stop-color="#163B68"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Pilar Estructural Izquierdo (Respaldo Grupo Dilas) -->
+  <rect x="18" y="16" width="20" height="88" rx="7" fill="url(#dilasPillarGrad)"/>
+
+  <!-- Arco Tecnológico "D" (Conectividad Digital) -->
+  <path d="M46 25H60C80.4345 25 95 39.7746 95 60C95 80.2254 80.4345 95 60 95H46"
+        stroke="url(#dilasArcGrad)"
+        stroke-width="18"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+
+  <!-- Trazos y Nodos de Ecosistema (Web + Moodle + CRM) -->
+  <path d="M38 44H56L66 36" stroke="#06B6D4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M38 60H65" stroke="#1D4ED8" stroke-width="4" stroke-linecap="round"/>
+  <path d="M38 76H56L66 84" stroke="#10B981" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <circle cx="68" cy="35" r="5" fill="#06B6D4"/>
+  <circle cx="68" cy="60" r="5.5" fill="#1D4ED8"/>
+  <circle cx="68" cy="85" r="5" fill="#10B981"/>
+</svg>
