@@ -1,5 +1,5 @@
 {
-  "buildCommand": "cd web && npm install && npm run build",
-  "outputDirectory": "web/dist",
-  "installCommand": "cd web && npm install"
+  "installCommand": "if [ -d web ]; then cd web && npm install --include=dev --no-audit --no-fund; else npm install --include=dev --no-audit --no-fund; fi",
+  "buildCommand": "if [ -d web ]; then cd web && npm run build && rm -rf ../dist && cp -r dist ../dist; else npm run build; fi",
+  "outputDirectory": "dist"
 }

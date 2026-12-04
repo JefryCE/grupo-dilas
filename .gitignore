@@ -1,8 +1,11 @@
-# Dependencies
+# Dependencies & OS-specific lockfiles
 node_modules/
 web/node_modules/
+package-lock.json
+web/package-lock.json
 
 # Production build output
+dist/
 web/dist/
 
 # Logs & OS files
